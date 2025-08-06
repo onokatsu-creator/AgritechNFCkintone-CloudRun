@@ -41,6 +41,7 @@ def clock_in():
 
 @app.route('/record-attendance', methods=['POST'])
 def record_attendance():
+
     kintone_domain = os.environ.get('KINTONE_DOMAIN')
     user_master_app_id = os.environ.get('KINTONE_USER_MASTER_APP_ID')
     user_master_api_token = os.environ.get('KINTONE_USER_MASTER_API_TOKEN')
