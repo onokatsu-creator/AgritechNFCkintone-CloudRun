@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>出勤打刻</title>
+    <title>認証打刻</title>
     <style>
         html { font-size: 16px; }
         body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN W3", Arial, "メイリオ", Meiryo, sans-serif; text-align: center; padding-top: 50px; background-color: #f4f7f6; }
@@ -84,7 +84,7 @@
             const timeEl = document.getElementById('time');
             const statusEl = document.getElementById('status');
 
-            messageEl.textContent = '出勤を記録中...';
+            messageEl.textContent = '認証を記録中...';
             statusEl.textContent = '';
 
             fetch('/record-attendance', {
@@ -106,7 +106,7 @@
 
                     messageEl.textContent = `${workerName}さん、おはようございます！`;
                     timeEl.textContent = timeString;
-                    statusEl.textContent = '出勤を記録しました。作業を開始してください。';
+                    statusEl.textContent = '認証に成功しました。作業を開始してください。';
                 } else {
                     messageEl.textContent = 'エラー';
                     statusEl.textContent = result.message;
